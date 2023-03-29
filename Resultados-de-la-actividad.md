@@ -2,6 +2,7 @@ Welcome to the Actividad-1-Mapeo-de-coordenadas- wiki!
 
 # Actividad 1 (Mapeo de coordenadas) 
 **Implementar el código requerido para generar un mapeo del siguiente sistema global al sistema local de referencia del robot móvil y viceversa.**
+
 ![Captura de pantalla de 2023-03-28 17-07-17](https://user-images.githubusercontent.com/100945720/228386786-7d16eb4d-7eea-4428-9339-2ffe601d990a.png)
     
 **Obtener el mapeo de las siguientes coordenadas inerciales, hacia un marco de referencia local y comprobar si se obtienen las coordenadas iniciales con el mapeo inverso.**
