@@ -54,3 +54,7 @@ d) (0, 0, 180°)
 
 
 e) (-6, 3, -55°)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/071035db-aa2f-4dd4-a1dc-d88abbc56c0a)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/492275cc-4020-457e-9ebf-c6b8368ccd82)
