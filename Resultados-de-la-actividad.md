@@ -24,6 +24,21 @@ a) (-5, 9, -2°)
 
 b) (-3, 8, 63°)
 
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/85d47bc3-4bbd-490d-b1e0-4a7c937228fc)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/1ba266dd-bffa-48fa-9194-1391ca374808)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/25ab5388-e913-4a84-a07d-83ff438f99b8)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/4905a07d-ff8a-417b-8157-3fcf3940f13b)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/9222d59a-cd7e-4874-bc38-d50949d47359)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/9655ac0a-492b-4ee8-807b-74845c519f0b)
+
+![image](https://github.com/Fridalizett/Actividad-1-Mapeo-de-coordenadas-/assets/100945720/9b61a49c-740e-4b68-bcc2-1b0bc4b7a206)
+
+
 c) (5, -2, 90°)
 
 d) (0, 0, 180°)
